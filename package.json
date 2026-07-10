@@ -31,7 +31,7 @@
         "Math"
     ],
     "dependencies": {
-        "echarts": "4.2.1",
+        "echarts": "6.1.0",
         "echarts-gl": "^1.1.1",
         "element-ui": "2.13.0",
         "normalize.css": "7.0.0",
